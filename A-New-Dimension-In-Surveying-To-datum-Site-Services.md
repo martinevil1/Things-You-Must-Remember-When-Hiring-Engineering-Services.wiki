@@ -1,0 +1,13 @@
+Welcome to datum site Services, the UK's leading land & engineering surveying company. we tend to focus on surveys for designing, Pre-construction, Construction and Structural watching and our ten years of expertise insures we tend to deliver sensible solutions while giving price for cash.
+
+**Datum Site Services**: - Our business is concerning measuring and that we are providing land and building survey info to the development business since our establishment. Over time, we've got adult and developed to become the leader within the field of Construction, Engineering and Land measuring. With our head workplace primarily [Setting out Engineer London](http://datumsiteservices.co.uk) and a satellite workplace in Scotland, we tend to apply our advanced information throughout the United Kingdom and internationally, operating across the development business on each massive and little scale comes.
+
+We acknowledge that prime quality measuring may be a very important component of coming up with, style and construction. Whether or not you're associate degree creator, Developer, authority Engineer, Construction Manager or administrative body we are able to offer you with precise and elaborated measuring info in any respect stages of your project.
+
+Datum site Services prides itself on the standard of our service, that is delivered by our variety of sturdy trained skilled team of surveyors and CAD specialists utilizing the most recent technology, state of the art electronic measuring instrumentality with innovative PC code solutions.
+
+Datum site Services aims to produce associate degree correct and reliable service for our purchasers and to deliver measuring information on time and among budget. Our Quality Management comes from our unequaled expertise, the employment of state of the art instrumentality and also the implementation of systematic survey procedures and techniques.
+
+If you need land measuring, building measuring, construction measuring, topographic surveys, then contact datum site Services for knowledgeable and value effective service which is able to be tailored to suit your necessities.
+
+Our capable survey groups square measure operating throughout the united kingdom capturing key information used for topographic surveys, building surveys, land surveys and structural watching. Flick through our services by clicking the links on the left and see what datum site Services will do for you. If you have got any queries please decision our head workplace.
